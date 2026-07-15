@@ -6,6 +6,7 @@ This repository is created for the FlyRank AI Engineering Track.
 
 - Node.js
 - Git
+- GitHub
 - Cursor IDE
 
 ## Project Goal
