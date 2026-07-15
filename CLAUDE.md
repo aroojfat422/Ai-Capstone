@@ -14,3 +14,7 @@
 - Keep functions small and focused.
 - Follow Conventional Commits for Git.
 - Ask AI to explain changes before applying them.
+
+## Additional Rule
+
+Always write clear and well-documented code.
