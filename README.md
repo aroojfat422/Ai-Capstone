@@ -8,6 +8,10 @@ This repository is created for the FlyRank AI Engineering Track.
 - Git
 - Cursor IDE
 
+## Project Goal
+
+Learn AI-assisted development using Git, GitHub, and Cursor.
+
 ## Author
 
 Arooj
