@@ -1,0 +1,16 @@
+{
+  "name": "ai-capstone",
+  "version": "1.0.0",
+  "description": "AI Capstone Project — FlyRank AI Engineering Track",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["ai", "capstone"],
+  "author": "Arooj",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

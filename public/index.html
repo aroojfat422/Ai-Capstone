@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Capstone — Prompt Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="logo">
+          <span class="logo-icon" aria-hidden="true">✦</span>
+          <span class="logo-text">AI Capstone</span>
+        </div>
+        <p class="tagline">FlyRank AI Engineering Track</p>
+      </header>
+
+      <main class="main">
+        <div class="prompt-container">
+          <section class="hero">
+            <h1>What would you like to build today?</h1>
+            <p>Ask anything — code, ideas, explanations, or creative writing.</p>
+          </section>
+
+          <section class="prompt-section" aria-label="AI prompt">
+            <div class="prompt-box">
+              <label for="prompt-input" class="sr-only">Your prompt</label>
+              <div class="textarea-wrap">
+                <textarea
+                  id="prompt-input"
+                  rows="5"
+                  placeholder="Describe your idea or ask a question…"
+                  maxlength="2000"
+                  aria-describedby="char-count"
+                ></textarea>
+                <p id="char-count" class="char-count" aria-live="polite">0 / 2000</p>
+              </div>
+
+              <div class="suggestions" role="list" aria-label="Example prompts">
+                <button type="button" class="chip" data-prompt="Explain how async/await works in JavaScript">
+                  Explain async/await
+                </button>
+                <button type="button" class="chip" data-prompt="Write a short poem about coding at night">
+                  Poem about coding
+                </button>
+                <button type="button" class="chip" data-prompt="Give me 3 project ideas for an AI capstone">
+                  Capstone ideas
+                </button>
+              </div>
+
+              <button type="button" id="submit-btn" class="submit-btn" disabled aria-busy="false">
+                <span class="submit-label">Send</span>
+              </button>
+            </div>
+          </section>
+
+          <section id="response-section" class="response-section hidden" aria-live="polite">
+            <div class="response-header">
+              <h2>Response</h2>
+              <span id="response-badge" class="response-badge"></span>
+            </div>
+            <div id="response-content" class="response-content"></div>
+          </section>
+
+          <div id="error-banner" class="error-banner hidden" role="alert"></div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <p>Built by Arooj · BS Computer Science</p>
+      </footer>
+    </div>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>
